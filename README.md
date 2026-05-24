@@ -1,5 +1,11 @@
 # Video Compressor
 
+![Python](https://img.shields.io/badge/python-3.6+-blue.svg)
+![MoviePy](https://img.shields.io/badge/MoviePy-powered-purple.svg)
+![Multithreading](https://img.shields.io/badge/parallel-multithread-green.svg)
+![Status](https://img.shields.io/badge/status-draft-yellow.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+
 Multi-threaded batch video compressor that reduces file sizes by iterating through CRF values.
 
 ## Features
